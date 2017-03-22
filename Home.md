@@ -1,4 +1,4 @@
-Přehled sezení, které za sebou mají Anonymní Analytici:
+Přehled sezení, která za sebou mají Anonymní Analytici:
 
 [14. 2. 2017 Úvodní sezení](https://github.com/sovicak/AnonymniAnalytici/wiki/14.-2.-2017-%C3%9Avodn%C3%AD-sezen%C3%AD)
 
